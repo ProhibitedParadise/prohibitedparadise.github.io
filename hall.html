@@ -21,17 +21,20 @@ footer{margin-top:38px;padding-top:18px;border-top:1px solid var(--line);text-al
 
 /* Follow me - immersive scrollbars */
 * { scrollbar-width: thin; scrollbar-color: #4b9970 #060b09; }
+
+body{isolation:isolate;background:#060b09 radial-gradient(ellipse at 50% 0%,#11291d 0%,#060b09 65%) fixed;padding:26px 16px 50px}
+#particles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}main{position:relative;max-width:760px}.back{border:1px solid #766342;border-radius:6px;padding:10px 16px;background:#102019;color:#ead09a;margin-bottom:32px}.back:hover{background:#20342d}h1{font-weight:normal;color:#f6d78e;text-shadow:0 0 24px #dcae5266;letter-spacing:.08em}.hall-frame{border:1px solid #766342;border-radius:12px;padding:clamp(12px,4vw,32px);background:rgba(8,19,14,.82);box-shadow:0 0 30px #b58b3920,inset 0 0 25px #b58b390b}.rule{background:linear-gradient(90deg,transparent,#766342,transparent)}li{border-color:#766342;background:linear-gradient(120deg,#102019,#0b1210);box-shadow:0 0 15px #b58b3910}.empty{border-color:#284236;background:#0b1410;box-shadow:none}.empty .num{color:#688878}.name{color:#a3e3ba}.infinity{text-align:center;color:#eac58c;font:26px Georgia,serif;margin:20px 0}footer{border-color:#766342}@media(prefers-reduced-motion:reduce){#particles{display:none}}
 </style>
 </head>
-<body><main>
+<body><canvas id="particles" aria-hidden="true"></canvas><main>
 <a class="back" href="index.html">← RETURN TO LOVE</a>
 <p class="kicker">RABBITHOLELAB // LES ARCHIVES DES VEILLES</p>
-<h1>THE FIRST TEN</h1>
-<p class="kicker">HALL OF FREEDOM</p>
+<h1>HALL OF FREEDOM</h1>
+<p class="kicker">THE FIRST TEN</p>
 <p class="subtitle">Ten traces. No winners. No leaderboard.<br>Only the first voices that chose to be heard.</p>
-<div class="rule"></div>
+<div class="infinity" aria-hidden="true">──── ∞ ────</div><section class="hall-frame" aria-label="The first ten traces">
 <p id="status" role="status" aria-live="polite">LISTENING FOR TRACES...</p>
-<ol id="traces" aria-label="The first ten approved public messages"></ol>
+<ol id="traces" aria-label="The first ten approved public messages"></ol></section>
 <footer><p>ONLY MESSAGES SHARED WITH CONSENT AND APPROVED BY THE ARCHIVES APPEAR HERE.</p><p><a href="privacy.html">PRIVACY &amp; DATA</a> · <a href="index.html">RETURN TO THE EXPERIMENT</a></p></footer>
 </main>
 <script>
@@ -77,4 +80,34 @@ footer{margin-top:38px;padding-top:18px;border-top:1px solid var(--line);text-al
     .catch(() => { status.textContent = 'THE ARCHIVES CANNOT BE REACHED RIGHT NOW. PLEASE TRY AGAIN LATER.'; });
 })();
 </script>
-</body></html>
+<script>(()=>{
+const c=document.getElementById('particles'),g=c.getContext('2d');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduced&&g){
+ let w=0,h=0,last=0,frame=0; const rand=Math.random;
+ const particles=Array.from({length:135},(_,i)=>({gold:i<65,x:rand(),y:rand(),speed:.025+rand()*.07,r:.5+rand()*1.5,a:.25+rand()*.65,phase:rand()*6.28}));
+ function draw(t){
+  const dt=Math.max(0,Math.min(.05,(t-last)/1000||0));last=t;
+  const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);
+  if(w!==r.width||h!==r.height){w=r.width;h=r.height;c.width=Math.round(w*d);c.height=Math.round(h*d);g.setTransform(d,0,0,d,0,0)}
+  g.clearRect(0,0,w,h);
+  for(const p of particles){
+   p.y+=(p.gold?-1:1)*p.speed*dt;if(p.y<0){p.y=1;p.x=rand()}if(p.y>1){p.y=0;p.x=rand()}
+   let x=p.x*w,y=p.y*h;
+   if(p.gold){
+    x+=Math.sin(t*.00065+p.phase)*9;
+    const center=Math.abs(x/w-.5)<.29;
+    const alpha=p.a*(.65+.35*Math.sin(t*.0018+p.phase))*(center?.48:.85);
+    g.fillStyle=`rgba(255,215,120,${alpha})`;g.shadowColor='#ffd477';g.shadowBlur=6;g.beginPath();g.arc(x,y,p.r,0,Math.PI*2);g.fill();
+   }else{
+    x=(p.x<.5?p.x*.48:.76+(p.x-.5)*.48)*w;
+    g.shadowBlur=3;g.shadowColor='#48ff86';g.fillStyle=`rgba(72,255,134,${p.a*.34})`;g.fillRect(x,y,1,6+p.r*8);
+   }
+  }
+  frame=requestAnimationFrame(draw);
+ }
+ function resume(){cancelAnimationFrame(frame);last=0;if(!document.hidden)frame=requestAnimationFrame(draw)}
+ document.addEventListener('visibilitychange',resume);resume();
+}
+
+})();</script></body></html>
