@@ -1,11 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Les Archives des Veilles</title>
-<style>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>LOVE — Follow me</title><style>
 :root {
   color-scheme: dark;
   --bg: #060b09;
@@ -139,77 +132,18 @@ footer .quiet { margin-top: 10px; min-height: 40px; background: transparent; bor
 
 /* Follow me - immersive scrollbars */
 * { scrollbar-width: thin; scrollbar-color: #4b9970 #060b09; }
-</style>
-</head>
-<body>
-<main>
 
-  <!-- ÉCRAN 1 — LA PORTE -->
-  <section id="s1" class="scene" hidden>
-    <h2 id="h1" class="kicker" tabindex="-1">THE DOOR</h2>
-    <div class="doorway" aria-hidden="true"><div class="glow"></div><div class="frame"></div><div class="leaf"></div><div class="floor"></div></div>
-    <div id="lines1" class="lines" aria-live="polite"></div>
-  </section>
+body{padding:0 16px 35px;background:#060b09}main{max-width:1000px}.hero{position:relative;overflow:hidden;isolation:isolate;margin:0 -16px;}.hero img{display:block;width:100%;height:auto}.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#060b09,transparent 24%);pointer-events:none}.kicker{padding-top:22px}.reveal{text-align:center;position:relative;margin:-18px auto 0;z-index:2}.reveal h1{font:normal clamp(27px,6vw,58px)/1.2 Georgia,serif;letter-spacing:.1em;color:#f6d78e;text-shadow:0 0 24px #dcae5266;margin:0 0 12px}.poem{font:italic clamp(18px,3vw,25px)/1.5 Georgia,serif;color:#e8dfc7}.content{max-width:760px;margin:auto;text-align:center}.video,.halllink{display:block;border:1px solid #766342;border-radius:6px;padding:18px;margin:24px auto;color:#ead09a;background:#102019;text-decoration:none}.video small,.halllink small{display:block;color:#a6b9aa}.video{width:100%}.halllink:hover{background:#20342d}.infinity{color:#eac58c;font:32px Georgia,serif;margin:26px 0 8px}.halltitle{font:normal clamp(24px,5vw,36px) Georgia,serif;letter-spacing:.12em;color:#a3e3ba;margin:12px 0}.doors{grid-template-columns:1fr 1fr}.doors button{text-align:center;border-color:#766342;color:#ead09a}.doors #doorQuiet{grid-column:1/-1;background:transparent;border:0;color:#a6b9aa}.panel{text-align:left}.panel.center{text-align:center}.intro-title{animation:fadeIn .8s ease both}.fade-out{animation:out .65s ease both}@keyframes out{to{opacity:0;transform:translateY(-5px)}}@media(max-width:480px){.doors{grid-template-columns:1fr}.hero{margin:0 -16px}.reveal{margin:0 auto}.kicker{font-size:10px;letter-spacing:1.5px}} 
 
-  <!-- ÉCRAN 2 — LA FAUSSE FIN -->
-  <section id="s2" class="scene" hidden>
-    <h2 id="h2" class="kicker" tabindex="-1">THE ANNOUNCEMENT</h2>
-    <div id="sky" class="sky"><div id="lines2" aria-live="polite"></div></div>
-  </section>
+body{isolation:isolate}#particles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}main,footer{position:relative} @media(prefers-reduced-motion:reduce){#particles{display:none}}
 
-  <!-- ÉCRAN 3 — LES HEURES -->
-  <section id="s3" class="scene" hidden>
-    <h2 id="h3" class="kicker" tabindex="-1">THE HOURS</h2>
-    <svg id="watch" class="watch" viewBox="0 0 200 200" role="img" aria-label="A pocket watch showing 10:12, then 1:08">
-      <circle cx="100" cy="100" r="94" fill="#1a1710" stroke="#eac58c" stroke-width="4"/>
-      <circle cx="100" cy="100" r="86" fill="#0d1512" stroke="#6b5a35" stroke-width="1"/>
-      <g id="ticks" stroke="#8fa69a" stroke-width="1.5"></g>
-      <g id="numerals" fill="#e0e9e4" font-family="Georgia, serif" font-size="14" text-anchor="middle" dominant-baseline="central"></g>
-      <g id="hourHand" class="hand"><line x1="100" y1="100" x2="100" y2="54" stroke="#eac58c" stroke-width="5" stroke-linecap="round"/></g>
-      <g id="minHand" class="hand"><line x1="100" y1="100" x2="100" y2="30" stroke="#a3e3ba" stroke-width="3" stroke-linecap="round"/></g>
-      <circle cx="100" cy="100" r="5" fill="#eac58c"/>
-    </svg>
-    <div id="digital" class="digital" aria-live="polite"></div>
-    <div class="chips">
-      <div class="chip" id="chip0"><div class="num">10</div><div class="slot" id="slot0">?</div><div class="word">ILLUSION</div></div>
-      <div class="chip" id="chip1"><div class="num">12</div><div class="slot" id="slot1">?</div><div class="word">CHOICE</div></div>
-      <div class="chip" id="chip2"><div class="num">1</div><div class="slot" id="slot2">?</div><div class="word">OBSERVER</div></div>
-      <div class="chip" id="chip3"><div class="num">8</div><div class="slot" id="slot3">?</div><div class="word">PERCEPTION</div></div>
-    </div>
-    <div id="love" class="love" hidden>LOVE</div>
-    <div id="lines3" class="lines" aria-live="polite" style="min-height:40px"></div>
-  </section>
+/* V2.2: soft edges, original illustration unchanged. */
+.hero{overflow:visible;background:transparent;border:0;box-shadow:none;border-radius:0}
+.hero:after{display:none}
+.hero img{border:0;border-radius:0;box-shadow:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 76%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 76%,transparent);mask-composite:intersect}
 
-  <!-- ÉCRAN 4 — LA POIGNÉE -->
-  <section id="s4" class="scene" hidden>
-    <h2 id="h4" class="kicker" tabindex="-1">THE HANDLE</h2>
-    <div id="lines4" class="lines" aria-live="polite"></div>
-    <div id="badgeBox" class="center" hidden><span class="badge">UNDER CONSTRUCTION: YOU <span class="heart" aria-hidden="true">♥</span> NO RUSH.</span></div>
-    <div id="foundBox" hidden>
-      <label class="field" for="found">SOMETHING YOU FOUND:</label>
-      <input type="text" id="found" maxlength="40" autocomplete="off" spellcheck="false" placeholder="...">
-      <p class="hint">OPTIONAL. IT STAYS ON THIS PAGE UNLESS YOU CHOOSE TO SEND IT.</p>
-      <div class="controls" style="margin-top:10px">
-        <button type="button" id="keepFound">KEEP IT</button>
-        <button type="button" id="blankFound">LEAVE IT BLANK</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ÉCRAN 5 — TROIS PORTES -->
-  <section id="s5" class="scene" hidden>
-    <h2 id="h5" class="kicker" tabindex="-1">THREE DOORS</h2>
-    <p class="center" style="margin:0">NONE OF THEM IS THE RIGHT ONE.</p>
-    <p id="foundEcho" class="center hint" hidden></p>
-    <div class="doors">
-      <button type="button" id="doorLeave" aria-expanded="false" aria-controls="pLeave">1 — LEAVE A TRACE</button>
-      <button type="button" id="doorCert" aria-expanded="false" aria-controls="pCert">2 — KEEP MY CERTIFICATE</button>
-      <button type="button" id="doorQuiet" aria-expanded="false" aria-controls="pQuiet">3 — LEAVE QUIETLY</button>
-    </div>
-    <p class="center" style="margin:18px 0 4px"><a class="btnlink" href="hall.html">✦ THE FIRST TEN — HALL OF FREEDOM</a></p>
-    <p class="hint center">THE FIRST TRACES LEFT BEHIND.</p>
-
-    <div id="pLeave" class="panel" hidden>
+.final-frame{border:1px solid #766342;border-radius:12px;padding:clamp(16px,4vw,32px);background:rgba(8,19,14,.82);box-shadow:0 0 30px #b58b3920,inset 0 0 25px #b58b390b;margin:12px auto 28px}.final-frame .video{margin:0 0 16px}.final-frame .doors{margin:0;gap:12px}.final-frame .doors .halllink{margin:0;display:flex;flex-direction:column;justify-content:center;min-height:54px;padding:12px 10px;box-sizing:border-box}.final-frame .doors #doorQuiet{grid-column:auto;border:1px solid #766342;background:#102019;color:#ead09a}.final-frame .doors button{font-size:13px}.final-frame .halllink{font-size:13px}.final-frame .panel{margin-top:20px}.hero img{transition:opacity 2.4s ease,filter 2.4s ease}.hero #celebration{position:absolute;inset:0;display:grid;place-items:center;z-index:2;pointer-events:none;opacity:0;font:normal clamp(19px,5.2vw,58px) Georgia,serif;letter-spacing:.07em;color:#ffe4a0;text-shadow:0 0 12px #b77c28,0 0 35px #f4c76d;transition:opacity .8s ease}.intro-running .hero img{opacity:0;filter:brightness(.3)}.intro-running.portal-visible .hero img{opacity:1;filter:brightness(1)}.intro-running.celebrate #celebration{opacity:1}.intro-running .reveal,.intro-running .content{opacity:0;pointer-events:none}.reveal,.content{transition:opacity .9s ease}.intro-running #particles{z-index:3}@media(prefers-reduced-motion:reduce){.hero img,.reveal,.content,#celebration{transition:none!important}}
+</style></head><body><canvas id="particles" aria-hidden="true"></canvas><main><p class="kicker">RABBIT HOLE LAB // FINAL CONNECTION</p><div class="hero"><div id="celebration" aria-hidden="true">CONGRATULATIONS</div><img src="portal.webp" width="1648" height="928" alt="A white rabbit at an open golden portal between a digital world and a sunlit valley"></div><div class="reveal"><h1 id="revealTitle">YOU FOUND IT</h1><p class="poem">You were never looking for an exit<br>You were looking for yourself</p></div><div class="content"><div class="infinity">──── ∞ ────</div><div class="final-frame"><button class="video" disabled>▷ &nbsp; BEYOND THE RABBIT HOLE<small>The final message — coming soon</small></button><div class="doors"><a class="halllink" href="hall.html">✦ &nbsp; HALL OF FREEDOM<small>Those who found their own way</small></a><button id="doorLeave" aria-expanded="false" aria-controls="pLeave">✎ LEAVE A TRACE</button><button id="doorCert" aria-expanded="false" aria-controls="pCert">✦ KEEP MY CERTIFICATE</button><button id="doorQuiet" aria-expanded="false" aria-controls="pQuiet">LEAVE QUIETLY</button></div>    <div id="pLeave" class="panel" hidden>
       <form id="msgForm" autocomplete="off" novalidate>
         <label class="field" for="pseudo">A NAME YOU GO BY</label>
         <input type="text" id="pseudo" minlength="2" maxlength="40" required autocomplete="off" spellcheck="false" placeholder="2–40 characters">
@@ -238,19 +172,11 @@ YOU MAY CLOSE THIS PAGE.
 YOU MAY ALSO STAY.
 THE DOOR IS OPEN EITHER WAY.</p>
     </div>
-  </section>
-
-  <div class="controls" id="controls">
-    <button type="button" id="skip" class="quiet" hidden>SKIP ▶</button>
-    <button type="button" id="next" hidden></button>
-  </div>
-</main>
-
-<footer>
+</div></div></main><footer>
   RABBITHOLELAB // LES ARCHIVES DES VEILLES<br>
   NO ACCOUNT REQUIRED. MESSAGES ARE STORED ONLY WHEN YOU SEND THEM. BOT PROTECTION BY CLOUDFLARE.
   <p><a href="privacy.html">PRIVACY &amp; DATA (GDPR)</a> · <button type="button" class="help-link" id="helpFooter">NEED HELP?</button></p>
-  <button type="button" id="replay" class="quiet">REPLAY FROM THE START</button>
+  <button type="button" id="replay" class="quiet">REPLAY THE REVEAL</button>
 </footer>
 <dialog id="helpDialog" aria-labelledby="helpTitle" aria-describedby="helpDescription">
   <h2 id="helpTitle">HAVING TROUBLE?</h2>
@@ -261,9 +187,7 @@ THE DOOR IS OPEN EITHER WAY.</p>
 </dialog>
 <noscript><div class="nojs">THIS EXPERIENCE REQUIRES JAVASCRIPT. You can still <a href="mailto:contact@lesarchivesdesveilles.fr?subject=LOVE%20%E2%80%94%20Message%20from%20a%20player">contact the Archives by email</a> (your email address will be visible to the recipient), or read our <a href="privacy.html">privacy information</a>.</div></noscript>
 
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script>
-(() => {
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script><script>(() => {
   "use strict";
 
   const helpDialog = document.getElementById("helpDialog");
@@ -321,175 +245,6 @@ THE DOOR IS OPEN EITHER WAY.</p>
 
   const state = { found: "" };
 
-  /* ---------- MOTEUR DE SCÈNES ---------- */
-  const scenes = [$("s1"), $("s2"), $("s3"), $("s4"), $("s5")];
-  const skipBtn = $("skip");
-  const nextBtn = $("next");
-  let nextFn = null;
-  let skipFn = null;
-  const timers = new Set();
-
-  function later(fn, ms) {
-    const id = setTimeout(() => { timers.delete(id); fn(); }, ms);
-    timers.add(id);
-    return id;
-  }
-  function clearTimers() { timers.forEach(id => clearTimeout(id)); timers.clear(); }
-
-  function setSkip(fn) { skipFn = fn; skipBtn.hidden = !fn || reduced; }
-  function setNext(label, fn) { nextBtn.textContent = label; nextBtn.hidden = false; nextFn = fn; }
-  function hideNext() { nextBtn.hidden = true; nextFn = null; }
-  skipBtn.addEventListener("click", () => { if (skipFn) skipFn(); });
-  nextBtn.addEventListener("click", () => { if (nextFn) nextFn(); });
-
-  function showScene(n) {
-    clearTimers();
-    setSkip(null);
-    hideNext();
-    scenes.forEach((s, i) => { s.hidden = (i + 1 !== n); });
-    const heading = $("h" + n);
-    if (heading && heading.focus) heading.focus({ preventScroll: false });
-  }
-
-  function addLine(container, text, cls) {
-    const p = document.createElement("p");
-    p.className = "line" + (cls ? " " + cls : "") + (reduced ? "" : " in");
-    p.textContent = text;
-    container.appendChild(p);
-    return p;
-  }
-
-  // Joue une suite de "temps" : automatiquement (avec SKIP) ou, si le mouvement est réduit, pas à pas.
-  function playBeats(beats, label, go) {
-    let i = 0;
-    const runOne = instant => { const b = beats[i++]; b.run(instant); return b; };
-    const finish = () => { setSkip(null); if (go) setNext(label, go); else hideNext(); };
-
-    if (reduced) {
-      const manual = () => {
-        runOne(true);
-        if (i >= beats.length) finish(); else setNext(TEXT.next, manual);
-      };
-      manual();
-      return;
-    }
-
-    const auto = () => {
-      if (i >= beats.length) { finish(); return; }
-      const b = runOne(false);
-      later(auto, b.wait);
-    };
-    setSkip(() => { clearTimers(); while (i < beats.length) runOne(true); finish(); });
-    auto();
-  }
-
-  /* ---------- ÉCRAN 1 ---------- */
-  function scene1() {
-    showScene(1);
-    const box = $("lines1");
-    box.replaceChildren();
-    playBeats(TEXT.s1.map((t, k) => ({ wait: k === 2 ? 700 : 1300, run: () => addLine(box, t) })), TEXT.step, scene2);
-  }
-
-  /* ---------- ÉCRAN 2 ---------- */
-  function scene2() {
-    showScene(2);
-    const sky = $("sky");
-    const box = $("lines2");
-    sky.className = "sky";
-    box.replaceChildren();
-    const beats = [];
-    TEXT.s2a.forEach((t, k) => beats.push({ wait: k === 0 ? 1400 : k === 1 ? 1600 : 2000, run: () => addLine(box, t, k === 0 ? "big" : "") }));
-    beats.push({ wait: 850, run: instant => { if (!instant) sky.classList.add("crack"); } });
-    beats.push({ wait: 1500, run: () => { sky.classList.remove("crack"); sky.classList.add("night"); box.replaceChildren(); addLine(box, TEXT.s2b[0], "big"); } });
-    beats.push({ wait: 1700, run: () => addLine(box, TEXT.s2b[1]) });
-    beats.push({ wait: 600,  run: () => addLine(box, TEXT.s2b[2]) });
-    playBeats(beats, TEXT.next, scene3);
-  }
-
-  /* ---------- ÉCRAN 3 ---------- */
-  const SVGNS = "http://www.w3.org/2000/svg";
-  (function drawDial() {
-    const ticks = $("ticks"), numerals = $("numerals");
-    for (let k = 0; k < 12; k++) {
-      const a = k * 30 * Math.PI / 180;
-      const line = document.createElementNS(SVGNS, "line");
-      line.setAttribute("x1", (100 + Math.sin(a) * 78).toFixed(2));
-      line.setAttribute("y1", (100 - Math.cos(a) * 78).toFixed(2));
-      line.setAttribute("x2", (100 + Math.sin(a) * 84).toFixed(2));
-      line.setAttribute("y2", (100 - Math.cos(a) * 84).toFixed(2));
-      ticks.appendChild(line);
-      const t = document.createElementNS(SVGNS, "text");
-      t.setAttribute("x", (100 + Math.sin(a) * 66).toFixed(2));
-      t.setAttribute("y", (100 - Math.cos(a) * 66).toFixed(2));
-      t.textContent = String(k === 0 ? 12 : k);
-      numerals.appendChild(t);
-    }
-  })();
-
-  let hourAngle = 0, minAngle = 0;
-  const clockwise = (current, target) => { let t = target; while (t < current) t += 360; return t; };
-
-  function setWatch(h, m, instant) {
-    const hourHand = $("hourHand"), minHand = $("minHand");
-    hourHand.style.transition = instant ? "none" : "";
-    minHand.style.transition = instant ? "none" : "";
-    hourAngle = clockwise(hourAngle, (h % 12) * 30 + m * 0.5);
-    minAngle = clockwise(minAngle, m * 6);
-    hourHand.style.transform = "rotate(" + hourAngle + "deg)";
-    minHand.style.transform = "rotate(" + minAngle + "deg)";
-    $("digital").textContent = String(h).padStart(2, "0") + ":" + String(m).padStart(2, "0");
-  }
-
-  function lightChip(k) {
-    $("chip" + k).classList.add("on");
-    $("slot" + k).textContent = TEXT.letters[k];
-  }
-
-  function scene3() {
-    showScene(3);
-    hourAngle = 0; minAngle = 0;
-    setWatch(12, 0, true);
-    $("digital").textContent = "";
-    for (let k = 0; k < 4; k++) { $("chip" + k).classList.remove("on"); $("slot" + k).textContent = "?"; }
-    $("love").hidden = true;
-    const box = $("lines3");
-    box.replaceChildren();
-    playBeats([
-      { wait: 2300, run: instant => setWatch(10, 12, instant) },
-      { wait: 1200, run: () => lightChip(0) },
-      { wait: 1700, run: () => lightChip(1) },
-      { wait: 2300, run: instant => setWatch(1, 8, instant) },
-      { wait: 1200, run: () => lightChip(2) },
-      { wait: 1400, run: () => lightChip(3) },
-      { wait: 2300, run: () => { $("love").hidden = false; } },
-      { wait: 600,  run: () => addLine(box, TEXT.s3end) }
-    ], TEXT.next, scene4);
-  }
-
-  /* ---------- ÉCRAN 4 ---------- */
-  function scene4() {
-    showScene(4);
-    const box = $("lines4");
-    box.replaceChildren();
-    $("badgeBox").hidden = true;
-    $("foundBox").hidden = true;
-    $("found").value = state.found;
-    const beats = TEXT.s4.map((t, k) => ({ wait: [1800, 2100, 2300, 3000, 2400][k], run: () => addLine(box, t, k === 3 ? "big" : "") }));
-    beats.push({ wait: 1700, run: () => { $("badgeBox").hidden = false; } });
-    beats.push({ wait: 100,  run: () => { $("foundBox").hidden = false; $("found").focus({ preventScroll: true }); } });
-    playBeats(beats, null, null);
-  }
-
-  function leaveFound(keep) {
-    state.found = keep ? clean($("found").value, CONFIG.maxFound) : "";
-    scene5();
-  }
-  $("keepFound").addEventListener("click", () => leaveFound(true));
-  $("blankFound").addEventListener("click", () => leaveFound(false));
-  $("found").addEventListener("keydown", event => { if (event.key === "Enter") { event.preventDefault(); leaveFound(true); } });
-
-  /* ---------- ÉCRAN 5 ---------- */
   const doors = { leave: [$("doorLeave"), $("pLeave")], cert: [$("doorCert"), $("pCert")], quiet: [$("doorQuiet"), $("pQuiet")] };
 
   function openDoor(name) {
@@ -508,14 +263,6 @@ THE DOOR IS OPEN EITHER WAY.</p>
     }
   }
   Object.keys(doors).forEach(name => doors[name][0].addEventListener("click", () => openDoor(name)));
-
-  function scene5() {
-    showScene(5);
-    Object.keys(doors).forEach(key => { doors[key][1].hidden = true; doors[key][0].setAttribute("aria-expanded", "false"); });
-    const echo = $("foundEcho");
-    echo.hidden = !state.found;
-    echo.textContent = state.found ? "FOUND: \u201C" + state.found + "\u201D. IT STAYS WITH YOU." : "";
-  }
 
   /* ----- le petit mot ----- */
   const messageBox = $("message");
@@ -664,18 +411,37 @@ THE DOOR IS OPEN EITHER WAY.</p>
     }, "image/png");
   });
 
-  /* ---------- REJOUER / DÉMARRAGE ---------- */
-  $("replay").addEventListener("click", () => {
-    state.found = "";
-    $("found").value = "";
-    $("status").textContent = "";
-    $("consentPublic").checked = false;
-    window.turnstile?.reset();
-    scene1();
-  });
 
-  scene1();
-})();
-</script>
-</body>
-</html>
+const title=$('revealTitle');let timers=[],burstStart=-Infinity;const root=document.body;function reveal(){timers.forEach(clearTimeout);root.classList.remove('portal-visible','celebrate');root.classList.add('intro-running');document.querySelector('.content').inert=true;title.textContent='YOU FOUND IT';timers=[setTimeout(()=>{root.classList.add('celebrate');burstStart=performance.now()},250),setTimeout(()=>root.classList.add('portal-visible'),1300),setTimeout(()=>root.classList.remove('celebrate'),3500),setTimeout(()=>{root.classList.remove('intro-running','portal-visible');document.querySelector('.content').inert=false;title.className='intro-title'},4400)];}if(!reduced){try{if(!sessionStorage.getItem('love-reveal-v23')){reveal();sessionStorage.setItem('love-reveal-v23','1')}}catch(e){reveal()}}$('replay').addEventListener('click',()=>{window.scrollTo(0,0);if(!reduced)reveal()});
+const c=$('particles'),g=c.getContext('2d');
+if(!reduced&&g){
+ let w=0,h=0,last=0,frame=0; const rand=Math.random;
+ const particles=Array.from({length:135},(_,i)=>({gold:i<65,x:rand(),y:rand(),speed:.025+rand()*.07,r:.5+rand()*1.5,a:.25+rand()*.65,phase:rand()*6.28}));
+ function draw(t){
+  const dt=Math.max(0,Math.min(.05,(t-last)/1000||0));last=t;
+  const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);
+  if(w!==r.width||h!==r.height){w=r.width;h=r.height;c.width=Math.round(w*d);c.height=Math.round(h*d);g.setTransform(d,0,0,d,0,0)}
+  g.clearRect(0,0,w,h);
+  const hero=document.querySelector('.hero').getBoundingClientRect();
+  for(const p of particles){
+   p.y+=(p.gold?-1:1)*p.speed*dt;if(p.y<0){p.y=1;p.x=rand()}if(p.y>1){p.y=0;p.x=rand()}
+   let x=p.x*w,y=p.y*h;
+   if(p.gold){
+    x+=Math.sin(t*.00065+p.phase)*9;
+    const center=Math.abs(x/w-.5)<.29;
+    const inHero=y>hero.top&&y<hero.bottom;
+    const alpha=p.a*(.65+.35*Math.sin(t*.0018+p.phase))*(center&&!inHero?.48:.85);
+    g.fillStyle=`rgba(255,215,120,${alpha})`;g.shadowColor='#ffd477';g.shadowBlur=6;g.beginPath();g.arc(x,y,p.r,0,Math.PI*2);g.fill();
+   }else{
+    x=(p.x<.5?p.x*.48:.76+(p.x-.5)*.48)*w;
+    g.shadowBlur=3;g.shadowColor='#48ff86';g.fillStyle=`rgba(72,255,134,${p.a*.34})`;g.fillRect(x,y,1,6+p.r*8);
+   }
+  }
+  const age=(t-burstStart)/1000;
+  if(age>=0&&age<2.1){for(let j=0;j<3;j++){const q=age-j*.18;if(q<0||q>1.8)continue;const cx=w*(.27+j*.23),cy=Math.min(h*.36,hero.top+hero.height*.43)+(j===1?-25:12);for(let i=0;i<34;i++){const ang=i*2*Math.PI/34+j*.8,vel=45+(i%7)*13,dist=vel*q;const x=cx+Math.cos(ang)*dist,y=cy+Math.sin(ang)*dist+22*q*q;g.shadowBlur=8;g.shadowColor='#ffd477';g.fillStyle=`rgba(255,218,139,${Math.max(0,1-q/1.8)})`;g.beginPath();g.arc(x,y,1.3,0,Math.PI*2);g.fill();}}}
+  frame=requestAnimationFrame(draw);
+ }
+ function resume(){cancelAnimationFrame(frame);last=0;if(!document.hidden)frame=requestAnimationFrame(draw)}
+ document.addEventListener('visibilitychange',resume);resume();
+}
+})();</script></body></html>
